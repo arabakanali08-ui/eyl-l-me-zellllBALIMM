@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Senin İçin 💙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="intro">
+  <button onclick="startSite()">Buna tıkla 💙</button>
+</div>
+
+<div class="content">
+  <img src="photo.jpg" class="photo">
+
+  <h1 class="text">[İSMİ BURAYA YAZ]</h1>
+  <h1 class="text">Seni düşündüğümde...</h1>
+  <h1 class="text">İçimde tarif edemediğim bir mutluluk oluyor</h1>
+  <h1 class="text">Belki sebebini bilmiyorum ama</h1>
+  <h1 class="text">İyi ki varsın ❤️</h1>
+</div>
+
+<div class="hearts"></div>
+
+<audio id="music" src="music.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
